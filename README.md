@@ -12,13 +12,15 @@ HTML・CSS・JavaScriptのみ。依存パッケージ、ビルド、外部フォ
 
 ## ローカルで表示
 
-リポジトリのルートで実行します。
+Node.js 22以上を使用し、リポジトリのルートで実行します。
+パッケージのインストールは不要です。
 
 ```sh
-python3 -m http.server 8000 --directory public
+npm run dev
 ```
 
-ブラウザで http://localhost:8000 を開きます。
+ブラウザで http://127.0.0.1:8000 を開きます。
+終了する場合は Ctrl+C を押します。
 
 ## Cloudflare Pagesへ公開
 
