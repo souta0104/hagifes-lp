@@ -61,3 +61,7 @@ footer { border-top: 1px solid #aaa; padding: 10px 0; text-align: center; font-s
 footer p { margin: 8px 0; }
 footer a { display: inline-block; padding: 4px; }
 @media (prefers-reduced-motion: reduce) { .ticker p { animation: none; width: auto; } }
+
+.info-list ul { margin: 0; padding-left: 18px; }
+.timetable-announcements { text-align: left; padding-left: 20px; overflow-wrap: anywhere; }
+.timetable-announcements ul { margin-top: 6px; padding-left: 18px; }
